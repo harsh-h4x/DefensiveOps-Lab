@@ -1,0 +1,69 @@
+{
+  "schema": "defensiveops-lab/1",
+  "fixtures": "synthetic only",
+  "versions": {
+    "relicgate": "0.2.0",
+    "sharelog-scrub": "0.2.0",
+    "runbookquill": "0.2.0",
+    "ConfigTally": "0.2.0",
+    "ChronoTriage": "0.2.0",
+    "NoteGhost": "1.0.0-rc.1"
+  },
+  "checks": [
+    {
+      "name": "RelicGate",
+      "result": "pass",
+      "report": "release-report.json",
+      "observation": "synthetic manifest and required SBOM metadata verification passed"
+    },
+    {
+      "name": "ShareLog Scrub",
+      "result": "pass",
+      "report": "support-sanitized.txt",
+      "observation": "sample email and IPv4 address redacted in a new copy"
+    },
+    {
+      "name": "ConfigTally",
+      "result": "pass",
+      "report": "config-summary.txt",
+      "observation": "two modifications: one allowed, one unallowed; count-only report"
+    },
+    {
+      "name": "ChronoTriage",
+      "result": "pass",
+      "report": "timeline-summary.json",
+      "observation": "normalized and summarized synthetic timestamps; duplicate aggregation is not corroboration"
+    },
+    {
+      "name": "RunbookQuill",
+      "result": "pass",
+      "report": "runbook-review.json",
+      "observation": "local read-only catalog returned approved synthetic checklist; no instructions executed"
+    },
+    {
+      "name": "NoteGhost",
+      "result": "pass",
+      "report": "noteghost-verify.txt",
+      "observation": "bundled synthetic sample exported and unsigned checksum manifest verified"
+    }
+  ],
+  "fixture_sha256": {
+    "after.json": "854639868daa8dd8145c6c827abf47c45cd20c52e01e4c4abc7365ad513de1a5",
+    "before.json": "d6b051ea8cc47f585e97e9b09e24d8965382968a70de56e8bfea4561a4313e67",
+    "events.csv": "c20d94e24eba04d789700009225e013df4092b819cf47001c457b18dc4ae69b7",
+    "monitor.json": "95cec86624f1b70fa957226908b6efc1f97005c1e7164767ba8e66ac3d0c4065",
+    "noteghost-demo.bin": "7948a9d2548fd6c61983c195e3ea0981c259ee98775584e5fb728744d64692e3",
+    "release/SHA256SUMS": "37df12a8d7c2a77205c3955ab39ba51e1e6a10b42dc77e5e3603ce3b752e9d56",
+    "release/app.txt": "3fbbd3362194ded75ff3f784ddfbd1807d9edaff1d0b4c32650bc75f5475e0cd",
+    "release/bom.json": "1a893d3d1e58f9129bbc5404fbb03df340e790f79d29d89ba21c5a84b81e87be",
+    "review.md": "4640b8513c57d4b6e7458daf13f9836e6f7184c464112bbad9e4792e07fd8d68",
+    "support.log.txt": "658e4ce33989d360828e0f4997ebe8be46b738c1f02f3add45f6d4a5715f282c"
+  },
+  "limitations": [
+    "Only synthetic samples; no live controls or security detection claims.",
+    "Hash matching checks integrity relative to a manifest, not authenticity.",
+    "Redaction/summaries do not guarantee removal of all sensitive information.",
+    "Runbook library exercise is not MCP protocol validation.",
+    "Do not act on a synthetic observation as a real incident."
+  ]
+}

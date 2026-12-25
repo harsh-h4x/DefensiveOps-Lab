@@ -1,0 +1,2 @@
+2026-12-25T02:31:00Z service=demo maintenance started by analyst@example.test source=192.0.2.10
+2026-12-25T02:33:00Z service=demo observed unexpected debug setting; review reference DEMO-TICKET-001

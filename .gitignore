@@ -1,0 +1,6 @@
+.downloads/
+.tools/
+.venv/
+results*/
+__pycache__/
+*.pyc

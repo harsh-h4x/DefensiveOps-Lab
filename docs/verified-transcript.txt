@@ -1,0 +1,8 @@
+PASS RelicGate: synthetic manifest and required SBOM metadata verification passed
+PASS ShareLog Scrub: sample email and IPv4 address redacted in a new copy
+PASS ConfigTally: two modifications: one allowed, one unallowed; count-only report
+PASS ChronoTriage: normalized and summarized synthetic timestamps; duplicate aggregation is not corroboration
+PASS RunbookQuill: local read-only catalog returned approved synthetic checklist; no instructions executed
+PASS NoteGhost: bundled synthetic sample exported and unsigned checksum manifest verified
+PASS original fixture hashes unchanged
+Six local checks passed; report: results-verified/lab-report.json

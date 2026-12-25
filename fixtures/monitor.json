@@ -1,0 +1,1 @@
+[{"timestamp":"2026-12-25T02:31:00Z","source":"service-a","event":"maintenance-start","detail":"Synthetic maintenance window"},{"timestamp":"2026-12-25T02:35:00Z","source":"monitor-a","event":"handoff","detail":"Analyst review requested"}]

@@ -1,0 +1,3 @@
+timestamp,source,event,detail
+2026-12-25T08:01:00+05:30,service-a,maintenance-start,Synthetic maintenance window
+2026-12-25T08:03:00+05:30,service-a,configuration-review,Synthetic unexpected setting observed

@@ -1,0 +1,8 @@
+[
+ {"repo":"RelicGate","tag":"v0.2.0","name":"relicgate-0.2.0-py3-none-any.whl","sha256":"6f051f60cc581f43897ae601fbe8a855d8dfcf09960a4678c1969f856d04b5db"},
+ {"repo":"sharelog-scrub","tag":"v0.2.0","name":"sharelog_scrub-0.2.0-py3-none-any.whl","sha256":"353016c8bebe5c88b5e5ea8291eaca6d12de30f095b042342924bf23cd81018e"},
+ {"repo":"RunbookQuill","tag":"v0.2.0","name":"runbookquill-0.2.0-py3-none-any.whl","sha256":"0381fe79c9c5c100c468d0fea26c349e37f5980110ff6ba71feff86aaee79ec6"},
+ {"repo":"ConfigTally","tag":"v0.2.0","name":"ConfigTally-v0.2.0-linux-amd64.tar.gz","sha256":"e5655bd415745e1053198b30e7b82efda264d7b3b6e5cd6e6e09a3617af6641e","binary":"configtally"},
+ {"repo":"ChronoTriage","tag":"v0.2.0","name":"chronotriage-0.2.0-linux-x86_64.tar.gz","sha256":"9969ebe2fd4aa16bd887bf3c87d1703d61d7e27896fa15a3f45db161a64c14a9","binary":"chronotriage"},
+ {"repo":"NoteGhost","tag":"v1.0.0-rc.1","name":"NoteGhost-1.0.0-rc.1-Linux-x64-CLI.zip","sha256":"bef376a03bb6580637f81bbcbde4dfb96c8147a4e8a229af65b581b0a24f10ae","binary":"noteghost-cli"}
+]
