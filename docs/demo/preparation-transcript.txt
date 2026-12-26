@@ -1,0 +1,8 @@
+$ python prepare.py
+Verified relicgate-0.2.0-py3-none-any.whl
+Verified sharelog_scrub-0.2.0-py3-none-any.whl
+Verified runbookquill-0.2.0-py3-none-any.whl
+Verified ConfigTally-v0.2.0-linux-amd64.tar.gz
+Verified chronotriage-0.2.0-linux-x86_64.tar.gz
+Verified NoteGhost-1.0.0-rc.1-Linux-x64-CLI.zip
+Preparation complete. No registry names were installed, only pinned local wheels.

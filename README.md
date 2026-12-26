@@ -42,6 +42,12 @@ The preparation step installs three pinned local wheels with `--no-index --no-de
 
 [Actual captured smoke run](docs/verified-transcript.txt) · [Classroom exercises and answer key](docs/EXERCISES.md) · [Fixture provenance and trust boundaries](docs/PROVENANCE.md)
 
+## See a fresh recording
+
+![Captured terminal output showing all six checks passed and the original fixture hashes unchanged](docs/demo/terminal.png)
+
+[Silent terminal replay (GIF)](docs/demo/terminal-replay.gif) · [Reproduce the recorded run](docs/demo/README.md). Both visuals are rendered from a fresh actual local run, not live GUI footage.
+
 ## Use it responsibly
 
 All data here are fictional or a previously published synthetic fixture. These checks do not prove a system is secure, authorize recovery of someone else's data, guarantee privacy or establish forensic chain of custody. Hash matching is relative to the recorded manifest, not signing or authenticity. The lab is an honest reproducibility exercise, not an enterprise certification or a live security scanner.
