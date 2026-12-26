@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use DefensiveOps Lab as a reproducibility reference, please cite this software and identify the exact commit tested."
+title: "DefensiveOps Lab"
+type: software
+authors:
+  - family-names: Sharma
+    given-names: Harsh
+repository-code: "https://github.com/harsh-h4x/DefensiveOps-Lab"
+url: "https://github.com/harsh-h4x/DefensiveOps-Lab"
+license: MIT
+abstract: "An offline-first synthetic lab for evaluating pinned defensive software tools, reproducing sample checks and recording evidence and limitations."
+keywords:
+  - defensive software
+  - reproducibility
+  - synthetic data
+  - software verification

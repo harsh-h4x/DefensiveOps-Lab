@@ -48,6 +48,12 @@ The preparation step installs three pinned local wheels with `--no-index --no-de
 
 [Silent terminal replay (GIF)](docs/demo/terminal-replay.gif) · [Reproduce the recorded run](docs/demo/README.md). Both visuals are rendered from a fresh actual local run, not live GUI footage.
 
+## Contribute or reuse the lab
+
+[Contribution guide](CONTRIBUTING.md) · [Project roadmap](ROADMAP.md) · [Reusable starter checklist](docs/STARTER.md) · [Security reporting](SECURITY.md) · [Citation metadata](CITATION.cff)
+
+Start with a documentation or reproducibility task in the roadmap. If your issue is security-sensitive, follow the private reporting instructions rather than opening a public issue.
+
 ## Use it responsibly
 
 All data here are fictional or a previously published synthetic fixture. These checks do not prove a system is secure, authorize recovery of someone else's data, guarantee privacy or establish forensic chain of custody. Hash matching is relative to the recorded manifest, not signing or authenticity. The lab is an honest reproducibility exercise, not an enterprise certification or a live security scanner.
