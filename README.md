@@ -1,5 +1,7 @@
 # DefensiveOps Lab
 
+**[Run the live Defensive Operations Workbench →](https://harsh-h4x.github.io/demos/research/defensiveops/)** — Execute six browser-native checks on the original public fictional fixtures: SHA-256, redaction, configuration drift, UTC timeline, read-only runbook and companion checksum. This is a focused browser reproduction, not execution of the six original native/CLI packages.
+
 <p align="center"><img src="assets/flow.svg" width="800" alt="Six independent offline defensive tools: release integrity, log preparation, config review, timeline, runbook reference and companion artifact verification"></p>
 
 A reproducible training lab that runs six pinned open-source security utilities against supplied synthetic data. It checks release assets, prepares logs, reviews configuration changes and incident timelines, consults runbooks and saves a report. No network scanning, production access or personal data collection.
