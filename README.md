@@ -60,4 +60,6 @@ Start with a documentation or reproducibility task in the roadmap. If your issue
 
 All data here are fictional or a previously published synthetic fixture. These checks do not prove a system is secure, authorize recovery of someone else's data, guarantee privacy or establish forensic chain of custody. Hash matching is relative to the recorded manifest, not signing or authenticity. The lab is an honest reproducibility exercise, not an enterprise certification or a live security scanner.
 
-MIT-licensed lab code. Independent projects keep their own upstream license. AI-assisted draft and implementation; contributions and verification are welcome.
+MIT-licensed lab code. Independent projects retain their upstream licenses. Development used AI assistance.
+
+**Verification checked 29 December 2026:** [2/2 CI jobs passed](https://github.com/harsh-h4x/DefensiveOps-Lab/actions/runs/52117244017) for unit and integration jobs. This records the tested revision, not a new production-readiness certification.
